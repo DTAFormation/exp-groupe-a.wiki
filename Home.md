@@ -11,3 +11,5 @@
 
 ## Bienvinguts en Català!!
 [[Boris LLanas]]
+
+Et personne ne met sa tronche ?!
