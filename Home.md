@@ -2,6 +2,8 @@
 
 ## Hello World
 [[Mathieu]] 
+![Homer](http://www.trbimg.com/img-5081fde9/turbine/la-et-cm-dan-castellaneta-homer-simpson-to-sta-001/599/599x337)
+
 
 # Welcom !! in the new US
 [[joeL T]]
