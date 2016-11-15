@@ -8,3 +8,7 @@ Welcome to the exp-groupe-a wiki!
 
 # Hi guys ;)
 [[Fawzi]]
+
+# Bienvinguts en Català!!
+![](https://lh6.googleusercontent.com/-9IfPXw_MSTY/AAAAAAAAAAI/AAAAAAAAAGY/8IqFirhdC8g/photo.jpg)
+[[Boris LLanas]]
