@@ -10,6 +10,6 @@
 [[Fawzi]]
 
 ## Bienvinguts en Català!!
-[[Boris LLanas]]
+[Boris llanas](https://github.com/llanas)
 
 Et personne ne met sa tronche ?!
