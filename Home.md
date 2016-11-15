@@ -11,6 +11,7 @@
 
 ## Bienvinguts en Català!!
 ![](https://media.licdn.com/mpr/mpr/shrink_100_100/AAEAAQAAAAAAAAdDAAAAJGQ4NjA1NGE1LWQyMjAtNGUzYS1iODdmLWI0OTM1MTI1YjJjYg.jpg)
+
 [Boris llanas](https://github.com/llanas)
 ### Cursus:
 * Licence informatique (Toulouse)
