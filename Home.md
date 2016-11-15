@@ -1,6 +1,6 @@
 # Welcome to the exp-groupe-a wiki!
 
-# Hello World
+## Hello World
 [[Mathieu]] 
 
 # Welcom !! in the new US
@@ -9,5 +9,5 @@
 # Hi guys ;)
 [[Fawzi]]
 
-# Bienvinguts en Català!!
+## Bienvinguts en Català!!
 [[Boris LLanas]]
