@@ -1,2 +1,2 @@
 Master en électronique et Télécommunications **[Joel T]** 
-![](http://images.google.fr/imgres?imgurl=http%3A%2F%2Fandrogeek.hu%2Fpictures%2Fhardver%2Fha-mar-az-emberek-egyre-kukabbak-legalabb-a-szemetes-legyen-okos_3.jpg&imgrefurl=http%3A%2F%2Fandrogeek.hu%2Fhir%2Fha-mar-az-emberek-egyre-kukabbak-legalabb-a-szemetes-legyen-okos&h=924&w=1600&tbnid=err0OrNCr--TLM%3A&vet=1&docid=65m8N3wRudqTZM&ei=MhYrWI-5O4zPa6GhhqgL&tbm=isch&iact=rc&uact=3&dur=296&page=0&start=0&ndsp=5&ved=0ahUKEwiPmu2b96rQAhWM5xoKHaGQAbUQMwgdKAAwAA&bih=925&biw=1920)
+![](https://media.licdn.com/mpr/mpr/shrink_100_100/AAEAAQAAAAAAAAfzAAAAJDk4YTE3NGJhLTY2ODYtNGViMS1iNGQ2LTdmYmRiMmY5ZDVkNw.jpg)
