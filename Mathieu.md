@@ -5,3 +5,5 @@
 * Donut
 * Duff
 * Moe
+* Maggie
+* Marge
